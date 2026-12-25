@@ -1,0 +1,9 @@
+@page{margin:16mm}
+html,body{background:#fff !important;color:#112A21 !important}
+header nav,.skip,[data-pause],.preview-pill,dialog{display:none !important}
+*{animation:none !important;transition:none !important}
+section,figure,table{break-inside:avoid}
+h1,h2,h3{break-after:avoid}
+main a[href^="http"]::after{content:" (" attr(href) ")";font-size:.8em}
+img,video{max-width:100% !important}
+/*! end of css/print.css */
